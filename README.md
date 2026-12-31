@@ -128,7 +128,7 @@ Example login payload:
 
 This project is licensed under the MIT License – see the LICENSE file for details.
 
-Copyright (c) 2026 Noah Bays
+Copyright (c) 2026 Heckerman-0
 
 ---
 
